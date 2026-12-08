@@ -25,9 +25,9 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          claude --print --dangerously-skip-permissions \
-            --allowedTools "WebSearch,Read,Write,Edit" \
-            "Weekly task: refresh 2-3 articles in src/pages/Learn.tsx with updated content, newer statistics, or improved sourcing. Steps: 1. Read src/pages/Learn.tsx — it has 20 articles in an ARTICLES array across 5 categories (FINANCE, HEALTH, MIND, SKILLS, WORK, SCIENCE). 2. Pick 2-3 articles to update where statistics could be more recent or new research was published — rotate through articles so different ones get updated each week. 3. Use WebSearch to find newer data or research for each chosen article (search: topic + 'research 2025' or 'study 2025'). 4. Only update content when you find genuinely better or newer information. Every claim must be backed by a named source (author, publication, year). 5. Edit src/pages/Learn.tsx with the improvements. Update the sources array if adding new citations. Constraints: NEVER mention LearningAI anywhere. Do not add or remove articles — only refresh content of existing ones. If WebSearch finds no meaningful updates for chosen articles, pick different ones."
+          cat << 'PROMPT' | claude --print --dangerously-skip-permissions --allowedTools "WebSearch,Read,Write,Edit"
+          Weekly task: refresh 2-3 articles in src/pages/Learn.tsx with updated content, newer statistics, or improved sourcing. Steps: 1. Read src/pages/Learn.tsx — it has 20 articles in an ARTICLES array across 5 categories (FINANCE, HEALTH, MIND, SKILLS, WORK, SCIENCE). 2. Pick 2-3 articles to update where statistics could be more recent or new research was published — rotate through articles so different ones get updated each week. 3. Use WebSearch to find newer data or research for each chosen article (search: topic + "research 2025" or "study 2025"). 4. Only update content when you find genuinely better or newer information. Every claim must be backed by a named source (author, publication, year). 5. Edit src/pages/Learn.tsx with the improvements. Update the sources array if adding new citations. Constraints: NEVER mention LearningAI anywhere. Do not add or remove articles — only refresh content of existing ones. If WebSearch finds no meaningful updates for chosen articles, pick different ones.
+          PROMPT
 
       - name: Commit and push if changed
         run: |
