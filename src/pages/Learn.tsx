@@ -40,7 +40,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Build an Emergency Fund First',
-        body: 'Before investing or aggressively paying debt, you need 3–6 months of essential expenses in a high-yield savings account (HYSA). This is your financial shock absorber. Without it, one medical bill or job loss forces you onto a credit card at 20%+ interest, which wipes out months of progress. The CFPB and virtually every credentialed financial planner list this as step one. Keep it in a separate account so you don\'t accidentally spend it. Right now, HYSAs at online banks pay 4–5% APY — your emergency fund should at least keep up with inflation.',
+        body: 'Before investing or aggressively paying debt, you need 3–6 months of essential expenses in a high-yield savings account (HYSA). This is your financial shock absorber. Without it, one medical bill or job loss forces you onto a credit card at 20%+ interest, which wipes out months of progress. The need is not abstract: a January 2025 Bankrate survey found 59% of Americans could not cover an unexpected $1,000 expense from savings, and only 41% said they would use savings to pay for it — the rest would borrow, lean on credit, or cut back. The CFPB and virtually every credentialed financial planner list this as step one. Keep it in a separate account so you don\'t accidentally spend it. Right now, HYSAs at online banks pay 4–5% APY — your emergency fund should at least keep up with inflation.',
       },
       {
         heading: 'The 50/30/20 Budget',
@@ -52,7 +52,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Invest in Index Funds, Not Individual Stocks',
-        body: 'S&P Dow Jones\'s SPIVA report has tracked actively managed funds for 20+ years. As of 2023, over 92% of active U.S. large-cap fund managers underperformed the S&P 500 index over a 20-year period. John Bogle, who founded Vanguard and invented the index fund, spent decades proving that low-cost index funds beat most professionals over time. The reason: lower fees compound in your favor. A 1% fee difference on a $100,000 portfolio over 30 years costs you roughly $100,000 in lost growth. Use your employer\'s 401(k) match first (it\'s a 50–100% instant return), then a Roth IRA, then taxable accounts.',
+        body: 'S&P Dow Jones\'s SPIVA report has tracked actively managed funds for 20+ years. According to the Year-End 2024 SPIVA U.S. Scorecard, 94% of active U.S. large-cap fund managers underperformed the S&P 500 over the prior 20-year period — and 65% underperformed in 2024 alone, worse than the 24-year average. John Bogle, who founded Vanguard and invented the index fund, spent decades proving that low-cost index funds beat most professionals over time. The reason: lower fees compound in your favor. A 1% fee difference on a $100,000 portfolio over 30 years costs you roughly $100,000 in lost growth. Use your employer\'s 401(k) match first (it\'s a 50–100% instant return), then a Roth IRA, then taxable accounts.',
       },
       {
         heading: 'The One Rule That Changes Everything',
@@ -74,13 +74,18 @@ const ARTICLES: Article[] = [
         author: 'Remi Trudel — Journal of Marketing Research, 2012',
       },
       {
-        title: 'SPIVA U.S. Scorecard (Year-End 2023)',
+        title: 'SPIVA U.S. Scorecard (Year-End 2024)',
         author: 'S&P Dow Jones Indices',
         url: 'https://www.spglobal.com/spdji/en/research-insights/spiva/',
       },
       {
         title: 'The Little Book of Common Sense Investing',
         author: 'John C. Bogle',
+      },
+      {
+        title: 'Just 41% of Americans Could Pay a $1,000 Emergency Expense From Savings (2025)',
+        author: 'Bankrate — Annual Emergency Savings Report',
+        url: 'https://www.bankrate.com/banking/savings/emergency-savings-report/',
       },
       {
         title: 'Consumer Financial Protection Bureau — Building an Emergency Fund',
@@ -405,7 +410,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'The 21-Day Myth',
-        body: 'The claim that habits take 21 days to form traces to plastic surgeon Maxwell Maltz\'s 1960 observation that phantom limb sensations took ~21 days to fade — a claim about surgical recovery, not habit formation. The first rigorous study on habit formation timelines, published in the European Journal of Social Psychology by Phillippa Lally et al. (2010), tracked 96 participants over 12 weeks. The average time to reach automaticity was 66 days. The range was 18 to 254 days depending on the person and the complexity of the behavior. Simple habits (drinking a glass of water with breakfast) automated faster; complex ones (running before lunch) took far longer.',
+        body: 'The claim that habits take 21 days to form traces to plastic surgeon Maxwell Maltz\'s 1960 observation that phantom limb sensations took ~21 days to fade — a claim about surgical recovery, not habit formation. The first rigorous study on habit formation timelines, published in the European Journal of Social Psychology by Phillippa Lally et al. (2010), tracked 96 participants over 12 weeks. The average time to reach automaticity was 66 days. The range was 18 to 254 days depending on the person and the complexity of the behavior. Simple habits (drinking a glass of water with breakfast) automated faster; complex ones (running before lunch) took far longer. A 2024 systematic review and meta-analysis by Singh et al. in Healthcare, pooling 20 studies and 2,601 participants, confirmed the picture: median times of 59–66 days but enormous individual variability, from as few as 4 days to as many as 335. And a 2023 PNAS study by Buyalskaya et al. that applied machine learning to 12 million gym visits and 40 million hospital handwashing events found the timeline is dictated by the behavior itself — gym habits took roughly six months to solidify, while handwashing locked in within weeks.',
       },
       {
         heading: 'Implementation Intentions',
@@ -420,6 +425,16 @@ const ARTICLES: Article[] = [
       {
         title: 'How Are Habits Formed: Modeling Habit Formation in the Real World (2010)',
         author: 'Phillippa Lally et al. — European Journal of Social Psychology',
+      },
+      {
+        title: 'Time to Form a Habit: A Systematic Review and Meta-Analysis (2024)',
+        author: 'Singh, Murphy, Maher & Smith — Healthcare',
+        url: 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11641623/',
+      },
+      {
+        title: 'What Can Machine Learning Teach Us About Habit Formation? (2023)',
+        author: 'Buyalskaya, Milkman, Duckworth, Camerer et al. — PNAS',
+        url: 'https://www.pnas.org/doi/10.1073/pnas.2216115120',
       },
       {
         title: 'Implementation Intentions: Strong Effects of Simple Plans (1999)',
@@ -707,7 +722,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'The Augmentation Opportunity',
-        body: 'The empirical evidence so far shows AI augmenting skilled workers more than replacing them. A 2023 MIT study by Noy and Zhang on ChatGPT and professional writing found it increased productivity of less-skilled writers by 40% and compressed the performance gap between high and low performers. A BCG study on GPT-4 for consultant tasks found AI assistance boosted performance on feasible tasks by 40%+ while causing underperformance on tasks outside AI\'s reliable capabilities (consultants who trusted AI on those tasks did worse). The pattern: AI is a leverage multiplier for people who know the domain well enough to verify and direct the output.',
+        body: 'The empirical evidence so far shows AI augmenting skilled workers more than replacing them. A 2023 MIT study by Noy and Zhang on ChatGPT and professional writing found it increased productivity of less-skilled writers by 40% and compressed the performance gap between high and low performers. The largest real-world study to date — Brynjolfsson, Li, and Raymond\'s "Generative AI at Work," now peer-reviewed in the Quarterly Journal of Economics (2025) — tracked 5,172 customer-support agents and found AI assistance raised issues resolved per hour by 15% on average, with the biggest gains going to less-experienced workers while top performers barely changed. A BCG study on GPT-4 for consultant tasks found AI assistance boosted performance on feasible tasks by 40%+ while causing underperformance on tasks outside AI\'s reliable capabilities (consultants who trusted AI on those tasks did worse). The pattern: AI is a leverage multiplier for people who know the domain well enough to verify and direct the output.',
       },
       {
         heading: 'Skills That Compound in an AI World',
@@ -727,6 +742,11 @@ const ARTICLES: Article[] = [
         title: 'Experimental Evidence on the Productivity Effects of Generative AI (2023)',
         author: 'Shakked Noy & Whitney Zhang — MIT / Science',
         url: 'https://www.science.org/doi/10.1126/science.adh2586',
+      },
+      {
+        title: 'Generative AI at Work (2025)',
+        author: 'Erik Brynjolfsson, Danielle Li & Lindsey Raymond — Quarterly Journal of Economics',
+        url: 'https://academic.oup.com/qje/article/140/2/889/7990658',
       },
       {
         title: 'How People Can Create — and Destroy — Value with Generative AI (2023)',
