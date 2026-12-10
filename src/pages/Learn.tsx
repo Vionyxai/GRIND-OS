@@ -217,7 +217,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Ultra-Processed Food Is the Real Variable',
-        body: 'The nutritional debate about carbs vs. fat has largely distracted from a more important variable: food processing. A 2019 randomized controlled trial by Kevin Hall at NIH — the first to directly compare ultra-processed vs. whole food diets in a controlled setting — found that people eating ultra-processed foods consumed 500 extra calories per day and gained weight, while those eating whole foods lost weight, despite both groups being offered food ad libitum. Ultra-processed foods are engineered for hyper-palatability: optimized combinations of salt, sugar, and fat that override normal satiety signals.',
+        body: 'The nutritional debate about carbs vs. fat has largely distracted from a more important variable: food processing. A 2019 randomized controlled trial by Kevin Hall at NIH — the first to directly compare ultra-processed vs. whole food diets in a controlled setting — found that people eating ultra-processed foods consumed 500 extra calories per day and gained weight, while those eating whole foods lost weight, despite both groups being offered food ad libitum. Ultra-processed foods are engineered for hyper-palatability: optimized combinations of salt, sugar, and fat that override normal satiety signals. The long-term stakes are now being quantified at scale: a 2025 dose-response meta-analysis in the American Journal of Preventive Medicine (Nilson et al., pooling 239,982 participants across seven prospective cohorts) found that each 10% increase in the share of calories from ultra-processed food was associated with a 2.7% higher risk of all-cause mortality — and estimated that in high-consumption countries like the U.S. and U.K., roughly 14% of premature deaths in adults aged 30–69 are attributable to these foods.',
       },
       {
         heading: 'What Actually Works Long Term',
@@ -233,6 +233,11 @@ const ARTICLES: Article[] = [
       {
         title: 'Dietary Protein and Body Composition: A Meta-Analysis (2020)',
         author: 'Stokes et al. — Journal of the Academy of Nutrition and Dietetics',
+      },
+      {
+        title: 'Premature Mortality Attributable to Ultraprocessed Food Consumption in 8 Countries (2025)',
+        author: 'Nilson et al. — American Journal of Preventive Medicine',
+        url: 'https://doi.org/10.1016/j.amepre.2025.02.018',
       },
       {
         title: 'Comparative Effectiveness of Popular Diets (2020)',
@@ -258,7 +263,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Strength Training: The Overlooked Essential',
-        body: 'Most public health messaging focuses on cardio, but resistance training has distinct and irreplaceable benefits. After age 30, adults lose 3–8% of muscle mass per decade without resistance training (sarcopenia), accelerating to 15% per decade after 60. A 2022 meta-analysis in the British Journal of Sports Medicine found resistance training independently reduces all-cause mortality by 15–17%, cardiovascular mortality by 19%, and cancer mortality by 14%. The minimum effective dose is 2 sessions per week targeting all major muscle groups. Progressive overload — gradually increasing weight, reps, or sets over time — is the core principle.',
+        body: 'Most public health messaging focuses on cardio, but resistance training has distinct and irreplaceable benefits. After age 30, adults lose 3–8% of muscle mass per decade without resistance training (sarcopenia), accelerating to 15% per decade after 60. A 2022 meta-analysis in the British Journal of Sports Medicine found resistance training independently reduces all-cause mortality by 15–17%, cardiovascular mortality by 19%, and cancer mortality by 14%. A much larger 2026 cohort analysis in the same journal (Zhang, Lee & Giovannucci), following 147,374 adults for up to 30 years, pinned down the dose: 90–119 minutes of resistance training per week was associated with a 13% lower risk of all-cause mortality, 19% lower cardiovascular mortality, and 27% lower neurological-disease mortality — with no additional benefit above roughly two hours per week. The minimum effective dose is 2 sessions per week targeting all major muscle groups. Progressive overload — gradually increasing weight, reps, or sets over time — is the core principle.',
       },
       {
         heading: 'Zone 2 Cardio: The Foundation',
@@ -278,6 +283,11 @@ const ARTICLES: Article[] = [
       {
         title: 'Resistance Training and Mortality Risk (2022)',
         author: 'Momma et al. — British Journal of Sports Medicine',
+      },
+      {
+        title: 'Long-Term Resistance Training with All-Cause and Cause-Specific Mortality (2026)',
+        author: 'Zhang, Lee, Rezende, Ma & Giovannucci — British Journal of Sports Medicine',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13397323/',
       },
       {
         title: 'Zone 2 Training and Mitochondrial Function',
@@ -947,7 +957,7 @@ const ARTICLES: Article[] = [
     sections: [
       {
         heading: 'The Attention Economy',
-        body: 'Your attention is the product that advertising platforms sell. A 2023 study by RescueTime found knowledge workers average 2h 48m of focused work per day despite 8-hour workdays — the rest is fragmented by context switches, notifications, and meetings. Microsoft\'s Human Factors Lab published research in 2021 showing that back-to-back video meetings cause sustained elevation of cortisol and prefrontal cortex fatigue compared to meetings with breaks in between. The fundamental scarcity is not time — it\'s sustained, uninterrupted attention. Almost every evidence-backed productivity framework addresses this first.',
+        body: 'Your attention is the product that advertising platforms sell. A 2023 study by RescueTime found knowledge workers average 2h 48m of focused work per day despite 8-hour workdays — the rest is fragmented by context switches, notifications, and meetings. The fragmentation is worsening: Microsoft\'s 2025 Work Trend Index, surveying 31,000 knowledge workers across 31 countries, found the average employee is interrupted every two minutes during the workday by a meeting, email, or chat ping — totaling 275 interruptions a day, on top of 153 Teams messages and 117 emails. Microsoft\'s Human Factors Lab published research in 2021 showing that back-to-back video meetings cause sustained elevation of cortisol and prefrontal cortex fatigue compared to meetings with breaks in between. The fundamental scarcity is not time — it\'s sustained, uninterrupted attention. Almost every evidence-backed productivity framework addresses this first.',
       },
       {
         heading: 'Deep Work vs. Shallow Work',
@@ -966,6 +976,11 @@ const ARTICLES: Article[] = [
       {
         title: 'Deep Work: Rules for Focused Success in a Distracted World',
         author: 'Cal Newport — Grand Central Publishing, 2016',
+      },
+      {
+        title: 'Work Trend Index 2025: Breaking Down the Infinite Workday',
+        author: 'Microsoft WorkLab',
+        url: 'https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born',
       },
       {
         title: 'The Role of Deliberate Practice in the Acquisition of Expert Performance',
