@@ -112,7 +112,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Fees Are Compound Interest in Reverse',
-        body: 'The same math that grows wealth also destroys it. A 1% annual management fee sounds trivial. On $100,000 over 30 years at 7% gross return, the difference between a 0.05% expense ratio (Vanguard S&P 500 index fund) and a 1% actively managed fund is approximately $180,000 in final value — the fee costs more than the original investment. This was the core argument John Bogle made when founding Vanguard in 1975 and has been validated by decades of SPIVA performance data: net-of-fee returns of active managers consistently underperform the index they benchmark against.',
+        body: 'The same math that grows wealth also destroys it. A 1% annual management fee sounds trivial. On $100,000 over 30 years at 7% gross return, the difference between a 0.05% expense ratio (Vanguard S&P 500 index fund) and a 1% actively managed fund is approximately $180,000 in final value — the fee costs more than the original investment. This was the core argument John Bogle made when founding Vanguard in 1975 and has been validated by decades of SPIVA performance data: net-of-fee returns of active managers consistently underperform the index they benchmark against. The latest S&P Dow Jones Indices SPIVA U.S. Scorecard (Year-End 2025) found that 79% of actively managed large-cap U.S. equity funds trailed the S&P 500 in 2025 alone — up from 65% in 2024, and the fourth-worst showing in the scorecard\'s 25-year history.',
       },
       {
         heading: 'Inflation: The Silent Compounder Against You',
@@ -131,9 +131,9 @@ const ARTICLES: Article[] = [
         url: 'http://www.econ.yale.edu/~shiller/data.htm',
       },
       {
-        title: 'SPIVA U.S. Scorecard (Year-End 2023)',
-        author: 'S&P Dow Jones Indices',
-        url: 'https://www.spglobal.com/spdji/en/research-insights/spiva/',
+        title: 'SPIVA U.S. Scorecard (Year-End 2025)',
+        author: 'S&P Dow Jones Indices, 2026',
+        url: 'https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/',
       },
     ],
   },
@@ -160,7 +160,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Caffeine: The Sleep Debt Hider',
-        body: 'Caffeine blocks adenosine receptors in the brain. Adenosine is a byproduct of neural activity that builds up throughout the day, creating sleep pressure. Caffeine doesn\'t eliminate adenosine — it blocks you from feeling it. When caffeine clears, the adenosine surge hits all at once (the "caffeine crash"). The half-life of caffeine is 5–7 hours, meaning a 2pm coffee still has half its dose circulating at 9pm. A 2023 study in JAMA Internal Medicine found 400mg caffeine (about 4 cups of coffee) consumed 6 hours before bed reduced sleep by more than an hour. Cutting caffeine after noon is one of the highest-ROI sleep interventions with zero cost.',
+        body: 'Caffeine blocks adenosine receptors in the brain. Adenosine is a byproduct of neural activity that builds up throughout the day, creating sleep pressure. Caffeine doesn\'t eliminate adenosine — it blocks you from feeling it. When caffeine clears, the adenosine surge hits all at once (the "caffeine crash"). The half-life of caffeine is 5–7 hours, meaning a 2pm coffee still has half its dose circulating at 9pm. A 2013 study in the Journal of Clinical Sleep Medicine by Christopher Drake and colleagues found that 400mg of caffeine (about 4 cups of coffee) taken 6 hours before bed still cut total sleep by more than an hour — and participants did not notice the disruption themselves. Cutting caffeine after noon is one of the highest-ROI sleep interventions with zero cost.',
       },
       {
         heading: 'Temperature and Light Are the Controls',
@@ -168,7 +168,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Consistency Beats Duration',
-        body: 'Your circadian rhythm is a biological clock, not a suggestion. It runs on a 24-hour cycle tied to light exposure and social cues. Sleeping 8 hours but at inconsistent times — varying your bedtime by 2+ hours across the week — produces "social jet lag," a term coined by researcher Till Roenneberg. A 2012 study in Current Biology by Roenneberg et al. linked social jet lag to higher rates of obesity, metabolic syndrome, and mood disorders. Waking up at the same time every day (even weekends) is the single most effective anchor for sleep quality, more impactful than any supplement or device.',
+        body: 'Your circadian rhythm is a biological clock, not a suggestion. It runs on a 24-hour cycle tied to light exposure and social cues. Sleeping 8 hours but at inconsistent times — varying your bedtime by 2+ hours across the week — produces "social jet lag," a term coined by researcher Till Roenneberg. A 2012 study in Current Biology by Roenneberg et al. linked social jet lag to higher rates of obesity, metabolic syndrome, and mood disorders. Newer accelerometer data has sharpened the point: a study of 60,977 UK Biobank participants by Daniel Windred and colleagues (Sleep, 2024) found that people with the most regular sleep-wake patterns had a 20–48% lower risk of all-cause mortality than the least regular, and that sleep regularity predicted mortality more strongly than sleep duration did. Waking up at the same time every day (even weekends) is the single most effective anchor for sleep quality, more impactful than any supplement or device.',
       },
     ],
     sources: [
@@ -196,6 +196,11 @@ const ARTICLES: Article[] = [
       {
         title: 'Social Jetlag and Obesity',
         author: 'Till Roenneberg et al. — Current Biology, 2012',
+      },
+      {
+        title: 'Sleep Regularity Is a Stronger Predictor of Mortality Risk than Sleep Duration (2024)',
+        author: 'Windred et al. — Sleep',
+        url: 'https://doi.org/10.1093/sleep/zsad253',
       },
     ],
   },
@@ -317,11 +322,11 @@ const ARTICLES: Article[] = [
       },
       {
         heading: 'Physiological Sigh: The Fastest Reset',
-        body: 'Stanford neuroscientist Andrew Huberman has published research on the physiological sigh as the fastest way to downregulate the stress response in real time. The technique: a double inhale through the nose (inhale fully, then sniff in a little more), followed by a long exhale through the mouth. This deflates the small air sacs (alveoli) in the lungs that collapse during stress-induced shallow breathing, offloads CO2 more efficiently than a single breath, and directly activates the parasympathetic nervous system. Two to three cycles bring measurable reductions in heart rate and self-reported anxiety within 30–60 seconds.',
+        body: 'A 2023 randomized trial in Cell Reports Medicine by Melis Yilmaz Balban, David Spiegel, Andrew Huberman and colleagues at Stanford tested the physiological sigh ("cyclic sighing") as a way to downregulate the stress response in real time. The technique: a double inhale through the nose (inhale fully, then sniff in a little more), followed by a long exhale through the mouth. This deflates the small air sacs (alveoli) in the lungs that collapse during stress-induced shallow breathing, offloads CO2 more efficiently than a single breath, and directly activates the parasympathetic nervous system. In the trial, 111 participants practiced 5 minutes of breathwork or mindfulness meditation daily for a month; cyclic sighing produced the largest improvement in daily positive mood and the greatest reduction in resting respiratory rate. The broader evidence is encouraging but modest: a 2023 meta-analysis in Scientific Reports (Fincham et al., 12 randomized trials, 785 adults) found breathwork produced a small-to-medium reduction in self-reported stress, while cautioning that many studies had moderate risk of bias.',
       },
       {
         heading: 'Exercise, Sleep, and Social Connection as Stress Modulators',
-        body: 'The three most evidence-backed chronic stress reducers are exercise, sleep, and social connection. Exercise metabolizes cortisol and adrenaline — it completes the stress cycle, as Drs. Emily and Amelia Nagoski describe in Burnout (2019). Sleep is when cortisol is cleared and the HPA axis resets; sleep deprivation raises baseline cortisol. Social connection triggers oxytocin and serotonin, which directly counter the cortisol response. The UCLA Mind-Body Research Institute found that lonely individuals had 10–20% higher cortisol levels even at rest. These aren\'t soft lifestyle recommendations — they are the mechanisms by which the stress system resets.',
+        body: 'The three most evidence-backed chronic stress reducers are exercise, sleep, and social connection. Exercise metabolizes cortisol and adrenaline — it completes the stress cycle, as Drs. Emily and Amelia Nagoski describe in Burnout (2019). Sleep is when cortisol is cleared and the HPA axis resets; sleep deprivation raises baseline cortisol. Social connection triggers oxytocin and serotonin, which directly counter the cortisol response. The stakes are large: a meta-analysis of 148 studies and 308,849 people by Julianne Holt-Lunstad, Timothy Smith and Bradley Layton (PLOS Medicine, 2010) found that people with stronger social relationships had a 50% greater likelihood of survival over the study periods — an effect comparable to quitting smoking. These aren\'t soft lifestyle recommendations — they are the mechanisms by which the stress system resets.',
       },
     ],
     sources: [
@@ -341,6 +346,16 @@ const ARTICLES: Article[] = [
       {
         title: 'Burnout: The Secret to Unlocking the Stress Cycle',
         author: 'Emily Nagoski & Amelia Nagoski — Ballantine Books, 2019',
+      },
+      {
+        title: 'Effect of Breathwork on Stress and Mental Health: A Meta-Analysis of Randomised-Controlled Trials (2023)',
+        author: 'Fincham, Strauss, Montero-Marin & Cavanagh — Scientific Reports',
+        url: 'https://doi.org/10.1038/s41598-022-27247-y',
+      },
+      {
+        title: 'Social Relationships and Mortality Risk: A Meta-analytic Review (2010)',
+        author: 'Holt-Lunstad, Smith & Layton — PLOS Medicine',
+        url: 'https://doi.org/10.1371/journal.pmed.1000316',
       },
     ],
   },
